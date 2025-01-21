@@ -1,0 +1,15 @@
+h2{
+    color: brown;
+    font-size: 35px;
+    font-family:Parchment ;
+    text-align: left;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+td, th{
+    border: 2px solid red;
+    padding: 10px;
+    text-align: right;
+}
